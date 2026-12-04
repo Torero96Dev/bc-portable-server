@@ -1,0 +1,29 @@
+# Compiled standalone executables (distributed via GitHub Releases)
+/server.exe
+/server-linux
+/server-macos*
+
+# Local SQLite database and WAL/SHM files
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.db-shm
+*.db-wal
+
+# Pristine upstream client clone (fetched via update-client.bat / update-client.sh)
+/Bondage-College/
+
+# User mods (keep the disabled template)
+/custom-scripts/*
+!/custom-scripts/example-mod.js.disabled
+
+# Deno / Node generated caches
+/server/node_modules/
+
+# Personal / local files & IDE settings
+/chars.txt
+/.vscode/
+.DS_Store
+Thumbs.db
+*.log

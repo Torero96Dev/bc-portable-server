@@ -1,0 +1,27 @@
+/**
+ * Example Mod for Bondage Club using bcModSdk
+ * To enable this mod, rename this file to "example-mod.js".
+ * The portable server will automatically inject it into index.html at runtime.
+ */
+(function() {
+    'use strict';
+
+    if (!window.bcModSdk) {
+        console.warn("[ExampleMod] bcModSdk not found, aborting.");
+        return;
+    }
+
+    try {
+        const mod = window.bcModSdk.registerMod({
+            name: "ExampleMod",
+            fullName: "Example Mod for BC Portable Server",
+            version: "1.0.0",
+            repository: "https://github.com/Jomshir98/bondage-club-mod-sdk"
+        });
+
+        console.log("[ExampleMod] Successfully loaded via custom-scripts!");
+    } catch (err) {
+        console.error("[ExampleMod] Failed to register:", err);
+    }
+})();
+

@@ -1,0 +1,16 @@
+{
+  "port": 80,
+  "fallbackPort": 4288,
+  "host": "0.0.0.0",
+  "environment": "PROD",
+  "databasePath": "./bondageclub.sqlite",
+  "clientPath": "./Bondage-College/BondageClub",
+  "customScriptsPath": "./custom-scripts",
+  "maxHttpBufferSize": 2000000,
+  "ipConnectionLimit": 64,
+  "ipConnectionRateLimit": 30,
+  "clientMessageRateLimit": 100,
+  "maxIpAccountPerDay": 12,
+  "maxIpAccountPerHour": 4,
+  "logLevel": "standard"
+}

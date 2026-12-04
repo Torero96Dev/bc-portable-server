@@ -1,0 +1,17 @@
+{
+  "tasks": {
+    "dev": "deno run --allow-all src/main.ts",
+    "compile:win": "deno compile --allow-all --output ../server.exe src/main.ts",
+    "compile:linux": "deno compile --target x86_64-unknown-linux-gnu --allow-all --output ../server-linux src/main.ts"
+  },
+  "imports": {
+    "@std/path": "jsr:@std/path@^1.0.8",
+    "@std/media-types": "jsr:@std/media-types@^1.1.0",
+    "bcryptjs": "npm:bcryptjs@^2.4.3",
+    "socket.io": "npm:socket.io@^4.8.1"
+  },
+  "compilerOptions": {
+    "strict": false,
+    "noImplicitAny": false
+  }
+}
