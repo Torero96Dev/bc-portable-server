@@ -5,9 +5,9 @@ cd /d "%~dp0"
 if exist "Bondage-College\.git" goto :update
 
 echo Cloning Bondage Club client via Git sparse-checkout...
-git clone --depth 1 --filter=blob:none --sparse https://gitgud.io/BondageProjects/Bondage-College.git Bondage-College
+git -c http.sslBackend=openssl clone --depth 1 --filter=blob:none --sparse https://gitgud.io/BondageProjects/Bondage-College.git Bondage-College
 if errorlevel 1 goto :fail_clone
-git -C Bondage-College sparse-checkout set BondageClub
+git -c http.sslBackend=openssl -C Bondage-College sparse-checkout set BondageClub
 if errorlevel 1 goto :fail_sparse
 echo.
 echo ==============================================
@@ -17,7 +17,7 @@ goto :done
 
 :update
 echo Fetching latest updates from upstream...
-git -C Bondage-College pull --ff-only origin master
+git -c http.sslBackend=openssl -C Bondage-College pull --ff-only origin master
 if errorlevel 1 goto :fail_update
 echo.
 echo ==============================================
