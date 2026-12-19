@@ -4,28 +4,19 @@ Self-hosted server for [Bondage Club](https://gitgud.io/BondageProjects/Bondage-
 
 ## Quick start
 
-### Using a release binary
+Requires [Deno](https://deno.com/) 2.9.8+ and Git.
 
-1. Download `server.exe` (Windows) or `server-linux` (Linux x86_64) from Releases into this folder.
-2. Fetch the upstream Bondage Club client (`Bondage-College/BondageClub/`):
+1. Fetch the upstream Bondage Club client (`Bondage-College/BondageClub/`):
    - Windows: run `update-client.bat`
    - Linux: run `chmod +x update-client.sh && ./update-client.sh`
-3. Start the server:
-   - Windows: run `start-server.bat` (or `.\server.exe`)
-   - Linux: run `./start-server.sh` (or `./server-linux`)
-
-Open `http://localhost/BondageClub/` in your browser. If port `80` is already in use, the server falls back to port `4288` (`http://localhost:4288/BondageClub/`).
-
-### Running from source
-
-Requires [Deno](https://deno.com/) 2.9.8+.
-
-1. Run `update-client.bat` / `./update-client.sh` to clone the client.
 2. Start the server:
    ```bash
    cd server
    deno task dev
    ```
+   (Or run `start-server.bat` / `./start-server.sh` if you've compiled a binary.)
+
+Open `http://localhost/BondageClub/` in your browser. If port `80` is already in use, it falls back to `4288` (`http://localhost:4288/BondageClub/`).
 
 ## Updating the client
 
